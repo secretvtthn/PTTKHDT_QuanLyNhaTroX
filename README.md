@@ -1,6 +1,6 @@
 # Demo phần mềm Quản lý Nhà trọ X (WinForms)
 
-Đây là ứng dụng demo cho tiểu luận "Hệ thống Quản lý Nhà trọ X", môn Phân tích thiết kế hướng đối tượng.
+Đây là ứng dụng demo cho tiểu luận "Hệ thống Quản lý Nhà trọ X", học phần Phân tích thiết kế hướng đối tượng.
 
 - Ứng dụng hiện thực đủ **10 Use-Case hệ thống** ở Bảng 2.7 và **12 lớp thực thể** ở Bảng 2.18 của báo cáo Chương 2.
 - Kiến trúc 3 tầng gồm GUI → BLL → DAL. Dữ liệu lưu trong CSDL SQLite.
