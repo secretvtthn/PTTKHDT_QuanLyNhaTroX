@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net11.0-windows</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
     <Nullable>disable</Nullable>
     <ImplicitUsings>disable</ImplicitUsings>
@@ -15,7 +15,7 @@
 
   <ItemGroup>
     <!-- CSDL SQLite: một file nhatro_x.db tự tạo cạnh file .exe, không cần cài SQL Server -->
-    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.11" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.1" />
     <!-- Vẽ ảnh mã QR từ chuỗi VietQR -->
     <PackageReference Include="QRCoder" Version="1.6.0" />
   </ItemGroup>

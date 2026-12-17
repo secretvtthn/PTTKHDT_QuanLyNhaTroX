@@ -7,7 +7,7 @@
 
 ## 1. Cách chạy
 
-**Yêu cầu:** Windows 10/11 và Visual Studio 2022 (workload *.NET desktop development*, có sẵn .NET 8).
+**Yêu cầu:** Windows 10/11 và Visual Studio 2022 (workload *.NET desktop development*, có sẵn .NET 11).
 
 **Các bước:**
 
@@ -19,7 +19,7 @@
    Máy cần có mạng ở bước này.
 3. Bấm **F5**.
 
-**Lần chạy đầu tiên:** ứng dụng tự tạo file `nhatro_x.db` cạnh file `.exe` (thư mục `bin\Debug\net8.0-windows\`) và nạp dữ liệu giả lập. Cùng lúc, nó tạo file sao kê mẫu `SaoKe_GiaLap_12-2026.csv`.
+**Lần chạy đầu tiên:** ứng dụng tự tạo file `nhatro_x.db` cạnh file `.exe` (thư mục `bin\Debug\net11.0-windows\`) và nạp dữ liệu giả lập. Cùng lúc, nó tạo file sao kê mẫu `SaoKe_GiaLap_12-2026.csv`.
 
 **Muốn làm lại từ đầu:**
 - vào tab *Danh mục, cài đặt* → *Khôi phục dữ liệu mẫu ban đầu*;

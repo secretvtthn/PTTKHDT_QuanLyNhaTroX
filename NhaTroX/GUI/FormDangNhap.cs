@@ -38,19 +38,7 @@ namespace NhaTroX.GUI
             bang.Controls.Add(new Label());
             bang.Controls.Add(nut);
 
-            var ghiChu = new Label
-            {
-                AutoSize = true,
-                MaximumSize = new Size(360, 0),
-                ForeColor = SystemColors.GrayText,
-                Margin = new Padding(3, 12, 3, 3),
-                Text = "Tài khoản demo (dữ liệu giả lập):\n" +
-                       "• Chủ nhà trọ: chutro / 123456\n" +
-                       "• Khách thuê: 0900000001 … 0900000010 / 123456\n" +
-                       "  (số cuối là thứ tự khách; khách 08 đã trả phòng)"
-            };
-            bang.Controls.Add(ghiChu);
-            bang.SetColumnSpan(ghiChu, 2);
+            
             Controls.Add(bang);
         }
 

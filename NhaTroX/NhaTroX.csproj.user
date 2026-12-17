@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="GUI\FormChuTro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\FormDangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\FormKhachThue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\FormNhapLieu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\UcBaoTri.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="GUI\UcChiSo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="GUI\UcDanhMuc.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="GUI\UcDoiSoat.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="GUI\UcHoaDon.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="GUI\UcHopDong.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="GUI\UcPhong.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="GUI\UcThanhLy.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="GUI\UcThongKe.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
